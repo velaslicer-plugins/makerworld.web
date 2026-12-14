@@ -2,8 +2,6 @@
 
 A plugin for [Vela Slicer.NET](https://github.com/blivenwei/VELA-SLICER). The MakerWorld website inside the app. "Open in Bambu Studio" and other slicer links download the model and open it here.
 
-The release packages of Vela Slicer.NET already include this plugin. Use this repository for a newer version, or to put the plugin back after removing it.
-
 ## Install
 
 1. Download `makerworld.web-<version>.zip` from this repository's **Releases** (right-hand side of the page).
@@ -23,8 +21,6 @@ The plugin folder is normally `%APPDATA%\Vela Slicer.NET\plugins`; with a `data_
 # MakerWorld 网页
 
 [Vela Slicer.NET](https://github.com/blivenwei/VELA-SLICER) 的插件。在软件里打开 MakerWorld 网站；“用 Bambu Studio 打开”等按钮会下载模型并在本软件里打开。
-
-Vela Slicer.NET 的安装包和绿色包已经带了这个插件。想换新版本、或者删掉后装回来时才需要这个仓库。
 
 ## 安装
 
